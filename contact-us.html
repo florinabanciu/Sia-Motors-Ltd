@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us</title>
+      <link rel="stylesheet" href="./style.css">
+      <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Iceberg&display=swap" rel="stylesheet">
+
+</head>
+<body>
+  <nav class="sia-navbar">
+  <div class="nav-container">
+    <div class="hamburger">
+      <div class="line"></div>
+      <div class="line"></div>
+      <div class="line"></div>
+    </div>
+    <ul class="nav-links">
+       <li>
+        <a href="./index.html" class="nav-item">
+          <span class="icon">🔧</span>Home
+        </a>
+      </li>
+      <li>
+        <a href="./about-us.html" class="nav-item">
+          <span class="icon">🔧</span>About us
+        </a>
+      </li>
+      <li>
+        <a href="./services.html" class="nav-item">
+          <span class="icon">🔧</span>Services
+        </a>
+      </li>
+      <li>
+        <a href="./tyres.html" class="nav-item">
+          <span class="icon">🔧</span>Tyres
+        </a>
+      </li>
+      <li>
+        <a href="./contact-us.html" class="nav-item">  
+          <span class="icon">🔧</span>Contact Us
+        </a>
+      </li>
+    </ul>
+  </div>
+</nav>
+     <div class="contact-container">
+    <h2>Contact-us</h2>
+   <form method="post" action="contact.php">
+
+      <!-- IDENTIFICARE FORMULAR -->
+      <input type="hidden" name="form_id" value="contact_form">
+
+      <label for="name">Full Name</label>
+      <input type="text" id="name" name="name" required>
+
+      <label for="email">Email</label>
+      <input type="email" id="email" name="email" required>
+
+      <label for="phone">Telephone</label>
+      <input type="tel" id="phone" name="phone" required>
+
+      <label for="subject">Requested Service</label>
+      <select id="subject" name="subject" required>
+  <option value="" disabled selected></option>
+  <option value="Oil and Filter Change">Oil and Filter Change</option>
+  <option value="Computerized Car Diagnostics">Computerized Car Diagnostics</option>
+  <option value="Timing Chain/Belt Replacement">Timing Chain/Belt Replacement</option>
+  <option value="MOT">MOT</option>
+  <option value="Engine Repairs">Engine Repairs</option>
+  <option value="Car Remapping / ECU Tuning">Car Remapping / ECU Tuning</option>
+  <option value="Ambient Lighting Installation">Ambient Lighting Installation</option>
+  <option value="Window Tinting / Film Installation">Window Tinting / Film Installation</option>
+  <option value="Auto Painting and More">Auto Painting and More</option>
+  <option value="Tire Replacement">Tire Replacement</option>
+  <option value="Other services">Other services</option>
+</select>
+
+      <label for="message">Additional Information</label>
+      <textarea id="message" name="message" required></textarea>
+
+      <label for="date">Preferred Appointment Date</label>
+      <input type="date" id="date" name="date">
+
+      <button type="submit">Submit Request</button>
+    </form>
+</div>
+  <!-- Recovery icon -->
+<a href="tel:+447511960409" class="recovery-icon" title="Call Recovery Service">
+  <img src="./recovery icon.png" alt="Recovery" />
+</a>
+
+     <script>
+document.addEventListener('DOMContentLoaded', () => {
+  const hamburger = document.querySelector('.hamburger');
+  const navLinks = document.querySelector('.nav-links');
+
+  hamburger.addEventListener('click', () => {
+    navLinks.classList.toggle('active');
+  });
+});
+</script>
+</body>
+</html>

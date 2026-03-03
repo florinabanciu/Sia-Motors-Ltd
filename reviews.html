@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Reviews</title>
+    <link rel="stylesheet" href="style.css">
+      <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Iceberg&display=swap" rel="stylesheet">
+
+</head>
+<body>
+  <nav class="sia-navbar">
+  <div class="nav-container">
+    <div class="hamburger">
+      <div class="line"></div>
+      <div class="line"></div>
+      <div class="line"></div>
+    </div>
+    <ul class="nav-links">
+       <li>
+        <a href="./index.html" class="nav-item">
+          <span class="icon">🔧</span>Home
+        </a>
+      </li>
+      <li>
+        <a href="./about-us.html" class="nav-item">
+          <span class="icon">🔧</span>About us
+        </a>
+      </li>
+      <li>
+        <a href="./services.html" class="nav-item">
+          <span class="icon">🔧</span>Services
+        </a>
+      </li>
+      <li>
+        <a href="./tyres.html" class="nav-item">
+          <span class="icon">🔧</span>Tyres
+        </a>
+      </li>
+      <li>
+        <a href="./contact-us.html" class="nav-item">  
+          <span class="icon">🔧</span>Contact Us
+        </a>
+      </li>
+    </ul>
+  </div>
+</nav>
+   <section class="reviews">
+  <h2>Customer Reviews</h2>
+
+  <div class="reviews-container">
+
+    <div class="review-card">
+      <div class="review-header">
+        <div class="review-avatar">😊</div>
+        <div>
+          <strong>Ella</strong>
+          <div class="stars">★★★★★</div>
+        </div>
+      </div>
+      <p>They changed my tires and checked the brakes. Very satisfied!</p>
+    </div>
+
+    <div class="review-card">
+      <div class="review-header">
+        <div class="review-avatar">🙂</div>
+        <div>
+          <strong>John</strong>
+          <div class="stars">★★★★★</div>
+        </div>
+      </div>
+      <p>Oil and filter change done quickly and professionally. My car feels much better.</p>
+    </div>
+
+    <div class="review-card">
+      <div class="review-header">
+        <div class="review-avatar">😄</div>
+        <div>
+          <strong>Mia</strong>
+          <div class="stars">★★★★★</div>
+        </div>
+      </div>
+      <p>Battery replaced and everything works perfectly. Highly recommend!</p>
+    </div>
+
+    <div class="review-card">
+      <div class="review-header">
+        <div class="review-avatar">😎</div>
+        <div>
+          <strong>Lucas</strong>
+          <div class="stars">★★★★★</div>
+        </div>
+      </div>
+      <p>New tires installed quickly and suspension checked. Friendly staff.</p>
+    </div>
+
+    <div class="review-card">
+      <div class="review-header">
+        <div class="review-avatar">🙂</div>
+        <div>
+          <strong>Amelia</strong>
+          <div class="stars">★★★★★</div>
+        </div>
+      </div>
+      <p>Brake pads replaced and brakes feel excellent now.</p>
+    </div>
+
+    <!-- clienți mai mofturoși -->
+    <div class="review-card">
+      <div class="review-header">
+        <div class="review-avatar">🤔</div>
+        <div>
+          <strong>Ethan</strong>
+          <div class="stars">★★★★☆</div>
+        </div>
+      </div>
+      <p>Brakes replaced and technical check done. Service was okay, but it took a little longer than expected.</p>
+    </div>
+
+    <div class="review-card">
+      <div class="review-header">
+        <div class="review-avatar">😐</div>
+        <div>
+          <strong>Mason</strong>
+          <div class="stars">★★★★☆</div>
+        </div>
+      </div>
+      <p>General service was good, but more explanations would have been helpful.</p>
+    </div>
+
+  </div>
+</section>
+ <script>
+document.addEventListener('DOMContentLoaded', () => {
+  const hamburger = document.querySelector('.hamburger');
+  const navLinks = document.querySelector('.nav-links');
+
+  hamburger.addEventListener('click', () => {
+    navLinks.classList.toggle('active');
+  });
+});
+</script>
+    
+</body>
+</html>

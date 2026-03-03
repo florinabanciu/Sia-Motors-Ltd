@@ -1,0 +1,28 @@
+To: officesiamotors@yahoo.com
+Subject: New Tyre Enquiry from test
+Name: test
+Email: test@gamil.com
+Phone: 0734477224
+Tyre Size: 222
+Quantity: 1
+Brand: Other
+Condition: Part-Worn
+
+Headers: From: officesiamotors@yahoo.com
+Reply-To: test@gamil.com
+
+---
+To: officesiamotors@yahoo.com
+Subject: New Tyre Enquiry from test
+Name: test
+Email: test@gamil.com
+Phone: 0734477224
+Tyre Size: 222
+Quantity: 2
+Brand: Avon
+Condition: Part-Worn
+
+Headers: From: officesiamotors@yahoo.com
+Reply-To: test@gamil.com
+
+---

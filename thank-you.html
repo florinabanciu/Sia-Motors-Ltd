@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Thank You!</title>
+ <link rel="stylesheet" href="./style.css">
+      <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Iceberg&display=swap" rel="stylesheet">
+
+<style>
+    body {
+        
+        text-align: center;
+        padding: 50px;
+       
+    }
+    .thank-you-box {
+        background: #fff;
+        padding: 40px;
+        border-radius: 12px;
+        display: inline-block;
+        box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+    }
+
+    /* Check mark */
+    .check {
+        font-size: 50px;
+        color: green;
+        margin-bottom: 20px;
+    }
+
+    /* Cheie și șurub */
+    #screw {
+        width: 60px;
+        margin: 0 auto -40px; /* pune surubul dedesubt */
+        display: block;
+        position: relative;
+        z-index: 1;
+    }
+
+    #wrench {
+        width: 100px;
+        margin: 0 auto 20px;
+        display: block;
+        position: relative;
+        z-index: 2;
+        transform-origin: center center;
+        animation: wrenchTurn 3s linear infinite;
+    }
+
+    @keyframes wrenchTurn {
+        0% { transform: rotate(0deg) translateY(0); }
+        25% { transform: rotate(15deg) translateY(-5px); }
+        50% { transform: rotate(-15deg) translateY(5px); }
+        75% { transform: rotate(10deg) translateY(-3px); }
+        100% { transform: rotate(0deg) translateY(0); }
+    }
+
+    /* Mesajul apare după animație */
+    #thank-message {
+        opacity: 0;
+        transition: opacity 1s ease-in;
+        margin-top: 20px;
+    }
+    #thank-message.show {
+        opacity: 1;
+    }
+
+    a {
+        display: inline-block;
+        margin: 10px;
+        text-decoration: none;
+        color: #0B1E5B;
+        font-weight: bold;
+        transition: color 0.2s;
+    }
+    a:hover {
+        color: #FFC400;
+    }
+</style>
+</head>
+<body>
+<div class="thank-you-box">
+
+    <!-- Cheie și surub -->
+   
+    <img id="wrench" src="./cheie.png" alt="Wrench">
+
+    <div class="check">✔</div>
+
+    <!-- Mesajul apare după animație -->
+    <div id="thank-message">
+        <h1>Thank You!</h1>
+        <p><strong>Your enquiry has been sent successfully.</strong><br>Our team will contact you shortly.</p>
+        <a href="index.html">Back to Homepage</a>
+    </div>
+</div>
+
+<script>
+    // Așteptăm 3 secunde și apoi afișăm mesajul
+    setTimeout(function() {
+        document.getElementById('thank-message').classList.add('show');
+    }, 3000);
+</script>
+</body>
+</html>
